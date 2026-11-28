@@ -2,11 +2,19 @@
 body, header, nav, main, footer, img, h1, h3, ul, aside, figure, figcaption, video {
     margin: 0;
     padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #1f2937;
     border: 0;
+    height: 100%
 }
+
 /* General Font & Body Styling */
 body{
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     color: #333;
     background-color: #fafbfc;
 }
@@ -102,9 +110,181 @@ body {
 }
 /* Main Content Area */
 .main-content {
+    flex: 1;
     max-width: 900px;
     margin: 40px auto;
     padding: 0 20px;
+}
+.employers-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px 60px;
+    background-color: #f8fafc;
+    border-bottom: 1px solid #e5e7eb;
+}
+.employers-hero h1 {
+    font-size:36px;
+    margin-bottom: 16px;
+    color: #111827;
+}
+.employers-hero p {
+    max-width: 620px;
+    margin: 0 auto 28px;
+    font-size: 16px;
+    line-heigth: 1.6;
+    color: #6b7280;
+}
+.hero-actions {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 0;
+    flex-wrap: wrap;
+}
+.hero-actions a{
+    margin: 0;
+    float: none;
+}
+.hero-actions button {
+    margin: 0;
+    float: none;
+}
+.btn-primary {
+    background-color: #007bff;
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0;
+    float: none;
+}
+.btn-primary hover {
+    background-color: #0069d9;
+    margin: 0;
+    float: none;
+}
+.btn-outline {
+    border: 1px solid #d1d5db;
+    background-color: #ffffff;
+    color: #374151;
+    padding: 12px 28px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 15px;
+}
+.btn-outline:hover {
+    border-color: #007bff;
+    color: #007bff;
+}
+/* Benefits Section */
+.benefits-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.benefits-section h2, .process-section h2 {
+  font-size: 28px;
+  margin-bottom: 36px;
+  color: #111827;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.benefit-card {
+  background-color: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 28px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: visible;
+}
+
+.benefit-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.benefit-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #6b7280;
+}
+
+/* Process Section */
+.process-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 20px 70px;
+  text-align: center;
+}
+
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+.step {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  height: auto
+}
+
+.step-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 100%;
+  background-color: #007bff;
+  color: #ffffff;
+  font-weight: bold;
+  margin: 0 auto 14px auto
+}
+
+.step h3 {
+  height: auto;
+  min-height: 0;
+  margin: 0 0 10px 0;
+  padding: 0;
+  font-size: 18px;
+  line-height: 1.3;
+  collor: #111827;
+}
+
+.step p {
+  position: static;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #6b7280;
 }
 /* Identity Section */
 .identity-section {
@@ -194,6 +374,7 @@ body {
 }
 /* Footer CTA Bar */
 .footer-cta {
+    margin-top: auto; 
     background-color: #000000;
     display: flex;
     justify-content: space-around;
@@ -237,6 +418,20 @@ body {
     padding: 8px 40px;
     font-size: 13px;
     border-bottom: 1px solid #f0f0f0;
+}
+.account-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    flex-shrink:0;
+    font-size: 14px;
+}
+.account-links a hover {
+    color: #007bff;
+}
+.account-links .divider {
+    color: #9ca3af;
 }
 .auth-nav a {
     color: #333;
@@ -394,6 +589,8 @@ body {
 
 /* Footer CTA Bar */
 .footer-cta {
+    width: 100%;
+    z-index: 1000;
     background-color: #000000;
     display: flex;
     justify-content: space-around;
