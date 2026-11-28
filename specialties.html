@@ -13,34 +13,43 @@
     <link rel="icon" type="image/png" sizes="32x32" href="Images/Brain.png">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     </head>
-    <!--Navigation Bar-->
-    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
-    <!-- Brand Logo and Text Container -->
-    <a class="navbar-brand d-flex align-items-center gap-2 fw-bold text-primary" href="#">
-        <img src="Images/Brain.png" alt="ThriveMind Brain Logo" class="brand-logo">
-        <span>ThriveMind<span class="text-dark"> Recruiting</span></span>
-    </a>
-        <div class="container">
-            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                <ul class="navbar-nav align-items-center">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="specialties.html">Specialties</a></li>
-                    <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
-                    <li class="nav-item"><a class="nav-link" href="foremployers.html">For Employers</a></li>
-                    <li class="nav-item"><a class="nav-link" href="jobs.html">Job Board</a></li>
-                    <li class="nav-item ms-lg-3"><a class="btn btn-primary px-4 rounded-pill" href="contactus.html">Get in Touch</a></li>
-                </ul>
-            </div>
+    <!-- Top Utility Bar -->
+    <header class="site-header border-bottom bg-light">
+      <div class="container py-1 d-flex justify-content-end">
+        <div class="account-links small">
+          <a href="My Account.html">My Account</a>
+          <span class="divider mx-1">|</span>
+          <a href="Login.html">Login</a>
         </div>
-    <!-- Header Section -->
-        <header class="site-header">
-    <!-- Top Utility Bar (My Account, Login, Phone) -->
-        <div class="account-links">
-                <a href="My Account.html">My Account</a> 
-                <span class="divider">|</span>
-                <a href="Login.html">Login</a>
-            </div>
-            </header>
+      </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+      <div class="container">
+        <!-- Brand Logo and Text Container -->
+        <a class="navbar-brand d-flex align-items-center font-weight-bold text-primary" href="index.html">
+          <img src="Images/Brain.png" alt="ThriveMind Brain Logo" class="brand-logo mr-2">
+          <span>ThriveMind<span class="text-dark"> Recruiting</span></span>
+        </a>
+
+        <!-- Button Toggler -->
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav align-items-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="specialties.html">Specialties</a></li>
+            <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="foremployers.html">For Employers</a></li>
+            <li class="nav-item"><a class="nav-link active" href="jobs.html">Job Board</a></li>
+            <li class="nav-item ml-lg-3"><a class="btn btn-primary px-4 rounded-pill" href="contactus.html">Get in Touch</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
     <!--Button Toggler -->
     <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
     <span class="navbar-toggler-icon"></span>
