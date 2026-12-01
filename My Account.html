@@ -44,15 +44,261 @@
         <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
           <ul class="navbar-nav align-items-center">
             <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="specialties.html">Specialties</a></li>
             <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
             <li class="nav-item"><a class="nav-link" href="foremployers.html">For Employers</a></li>
-            <li class="nav-item"><a class="nav-link active" href="jobs.html">Job Board</a></li>
+            <li class="nav-item"><a class="nav-link" href="jobs.html">Job Board</a></li>
             <li class="nav-item ml-lg-3"><a class="btn btn-primary px-4 rounded-pill" href="contactus.html">Get in Touch</a></li>
           </ul>
         </div>
       </div>
     </nav>
+
+  <!-- Main Dashboard Area -->
+  <main class="account-main">
+    <div class="container account-layout">
+
+      <!-- Left Sidebar Navigation -->
+      <aside class="account-sidebar">
+        <div class="profile-summary">
+          <div class="profile-meta">
+            <h2>John Doe</h2>
+            <span class="role-badge">Job Seeker</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav" role="tablist" aria-label="Account Sections">
+          <button type="button" class="tab-btn active" data-target="profile-panel" aria-selected="true">
+            Profile & Contact
+          </button>
+          <button type="button" class="tab-btn" data-target="applications-panel" aria-selected="false">
+            Saved & Applied Jobs
+          </button>
+          <button type="button" class="tab-btn" data-target="resume-panel" aria-selected="false">
+            Resume & Portfolio
+          </button>
+          <button type="button" class="tab-btn" data-target="security-panel" aria-selected="false">
+            Password & Security
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <a href="login.html" class="btn-signout">Sign Out</a>
+        </div>
+      </aside>
+
+      <!-- Right Content Panels -->
+      <section class="account-content">
+
+        <!-- Panel 1: Profile & Contact -->
+        <div id="profile-panel" class="tab-panel active">
+          <div class="panel-header">
+            <h1>Profile & Contact Information</h1>
+            <p>Keep your contact details and career preferences up to date for ThriveMind recruiters.</p>
+          </div>
+
+          <form class="account-form" action="#" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" required>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="accountEmail">Email Address</label>
+                <input type="email" id="accountEmail" name="accountEmail" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="location">City & State</label>
+                <input type="text" id="location" name="location">
+              </div>
+              <div class="form-group">
+                <label for="specialty">Primary Specialty</label>
+                <select id="specialty" name="specialty">
+                  <option value="healthcare">Healthcare & Clinical</option>
+                  <option value="finance">Finance & Accounting</option>
+                  <option value="operations">Operations & Management</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="headline">Professional Headline</label>
+              <input type="text" id="headline" name="headline">
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Save Changes</button>
+              <span class="save-status" id="profileStatus" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+
+        <!-- Panel 2: Applied Jobs -->
+        <div id="applications-panel" class="tab-panel">
+          <div class="panel-header">
+            <h1>Applied Jobs</h1>
+            <p>Track the status of your active submissions and bookmarked listings from the Job Board.</p>
+          </div>
+
+          <div class="job-list">
+            <div class="job-item">
+              <div class="job-info">
+                <h3>Teletherapist (1099 Independent Contractor)</h3>
+                <p>Remote (Hybrid) • Applied Nov 24, 2026</p>
+              </div>
+              <div class="job-meta">
+                <span class="status-pill status-review">In Recruiter Review</span>
+                <a href="https://apply.workable.com/healthcarerecruiter/j/13ECCE44A0/" class="job-link">View Listing</a>
+              </div>
+            </div>
+
+            <div class="job-item">
+              <div class="job-info">
+                <h3>Licensed Psychotherapist (1099 Independent Contractor)</h3>
+                <p>Remote • Applied Nov 18, 2026</p>
+              </div>
+              <div class="job-meta">
+                <span class="status-pill status-interview">Interview Scheduled</span>
+                <a href="https://apply.workable.com/healthcarerecruiter/j/86F5B304B8/" class="job-link">View Listing</a>
+              </div>
+            </div>
+
+            <div class="job-item">
+              <div class="job-info">
+                <h3>Remote FULLY Licensed Therapist (LMFT, LPCC, LP, LCSW)</h3>
+                <p>Remote • Applied December 23, 2026</p>
+              </div>
+              <div class="job-meta">
+                <span class="status-pill status-saved">In Recruiter Review</span>
+                <a href="https://apply.workable.com/healthcarerecruiter/j/AC77E8D4D4/" class="job-link">View Listing</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 3: Resume & Portfolio -->
+        <div id="resume-panel" class="tab-panel">
+          <div class="panel-header">
+            <h1>Resume & Portfolio</h1>
+            <p>Manage your primary resume on file and links shared with hiring managers.</p>
+          </div>
+
+          <div class="file-card">
+            <div class="file-details">
+              <strong>John_Doe_Resume_2026.pdf</strong>
+              <span>Uploaded Nov 20, 2026 • 412 KB</span>
+            </div>
+            <label class="btn-outline upload-label">
+              Replace File
+              <input type="file" accept=".pdf,.doc,.docx" hidden>
+            </label>
+          </div>
+
+          <form class="account-form" action="#" method="POST">
+            <div class="form-group">
+              <label for="portfolioUrl">Portfolio or GitHub URL</label>
+              <input type="url" id="portfolioUrl" name="portfolioUrl" placeholder="https://github.com/username">
+            </div>
+
+            <div class="form-group">
+              <label for="linkedinUrl">LinkedIn Profile URL</label>
+              <input type="url" id="linkedinUrl" name="linkedinUrl" placeholder="https://linkedin.com/in/username">
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Update Links</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Panel 4: Password & Security -->
+        <div id="security-panel" class="tab-panel">
+          <div class="panel-header">
+            <h1>Password & Security</h1>
+            <p>Update your password and manage email alerts for matching job openings.</p>
+          </div>
+
+          <form class="account-form" action="#" method="POST">
+            <div class="form-group">
+              <label for="currentPassword">Current Password</label>
+              <input type="password" id="currentPassword" name="currentPassword" placeholder="Enter current password">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="newPassword">New Password</label>
+                <input type="password" id="newPassword" name="newPassword" placeholder="Minimum 8 characters">
+              </div>
+              <div class="form-group">
+                <label for="confirmPassword">Confirm New Password</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter new password">
+              </div>
+            </div>
+
+            <div class="form-options">
+              <label class="checkbox-label">
+                <input type="checkbox" name="jobAlerts" checked>
+                <span>Send email alerts when new roles match my specialty</span>
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Update Security Settings</button>
+            </div>
+          </form>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+<!-- Lightweight Tab Switcher & Demo Save Feedback -->
+  <script>
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+
+    tabButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabButtons.forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        tabPanels.forEach(panel => panel.classList.remove('active'));
+
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        document.getElementById(btn.dataset.target).classList.add('active');
+      });
+    });
+
+    document.querySelectorAll('.account-form').forEach(form => {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const btn = form.querySelector('.btn-primary');
+        const originalText = btn.textContent;
+        btn.textContent = 'Saved!';
+        setTimeout(() => {
+          btn.textContent = originalText;
+        }, 1800);
+      });
+    });
+  </script>
+
+</body>
+</html>
 <!-- Footer -->
 <footer class="copyright">
         <div class="container">

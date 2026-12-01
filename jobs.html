@@ -39,7 +39,6 @@
         <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
           <ul class="navbar-nav align-items-center">
             <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="specialties.html">Specialties</a></li>
             <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
             <li class="nav-item"><a class="nav-link" href="foremployers.html">For Employers</a></li>
             <li class="nav-item"><a class="nav-link active" href="jobs.html">Job Board</a></li>
@@ -49,6 +48,126 @@
       </div>
     </nav>
 
+  <!-- Main Job Board Content -->
+  <main class="jobs-main">
+    <div class="container">
+
+      <!-- Search Hero Bar -->
+      <section class="search-banner" aria-labelledby="jobBoardHeading">
+        <div class="search-intro">
+          <h1 id="jobBoardHeading">Find Your Next Opportunity</h1>
+          <p>Explore open roles curated by ThriveMind Recruiting across Las Vegas and remote teams.</p>
+        </div>
+
+        <form id="jobSearchForm" class="search-bar" action="#" method="GET">
+          <div class="search-field">
+            <label for="keywordInput" class="sr-only">Job Title or Keywords</label>
+            <input 
+              type="text" 
+              id="keywordInput" 
+              name="q" 
+              placeholder="Job title, skill, or keyword..."
+            >
+          </div>
+
+          <div class="search-field">
+            <label for="locationSelect" class="sr-only">Location</label>
+            <select id="locationSelect" name="location">
+              <option value="all">All Locations</option>
+              <option value="Remote">Remote</option>
+            </select>
+          </div>
+
+          <div class="search-field">
+            <label for="specialtySelect" class="sr-only">Specialty</label>
+            <select id="specialtySelect" name="specialty">
+              <option value="all">All Specialties</option>
+              <option value="Healthcare">Healthcare</option>
+            </select>
+          </div>
+
+          <button type="submit" id="searchJobsBtn" class="btn-search">Search Jobs Now</button>
+        </form>
+      </section>
+
+      <!-- Results Count & Reset -->
+      <div class="results-toolbar">
+        <p id="resultsCount" class="results-count">Showing 4 open positions</p>
+        <button type="button" id="resetFiltersBtn" class="btn-reset">Reset Filters</button>
+      </div>
+
+      <!-- Job Listings Grid -->
+      <section class="jobs-grid" id="jobsGrid" aria-label="Open Job Listings">
+
+        <article class="job-card" data-title="Teletherapist (1099 Independent Contractor)" data-location="Remote" data-specialty="Healthcare">
+          <div class="job-card-footer">
+            <a href="https://apply.workable.com/healthcarerecruiter/j/13ECCE44A0/" class="btn-apply">Apply Now</a>
+          </div>
+          <div class="job-card-top">
+            <span class="job-tag">Remote | Contract</span>
+            <span class="job-type">Full-Time • Hybrid</span>
+          </div>
+          <h2>Teletherapist (1099 Independent Contractor)</h2>
+          <p class="job-location">Remote • $95,000 – $115,000 / yr</p>
+          <p class="job-summary">
+            Autonomous, client-centered Licensed Psychotherapist to deliver outpatient clinical care via telehealth.
+          </p>
+        </article>
+
+        <article class="job-card" data-title="Licensed Psychotherapist (1099 Independent Contractor)" data-location="Remote" data-specialty="healthcare">
+          <div class="job-card-footer">
+            <a href="https://apply.workable.com/healthcarerecruiter/j/86F5B304B8/" class="btn-apply">Apply Now</a>
+          </div>
+          <div class="job-card-top">
+            <span class="job-tag">Psychotherapist</span>
+            <span class="job-type">Full-Time • Remote</span>
+          </div>
+          <h2>Licensed Psychotherapist (1099 Independent Contractor)</h2>
+          <p class="job-location">Remote • $90,000 – $110,000 / yr</p>
+          <p class="job-summary">
+            Autonomous, client-centered Licensed Psychotherapist to deliver outpatient clinical care via telehealth.
+          </p>
+        </article>
+
+        <article class="job-card" data-title="Remote FULLY Licensed Therapist (LMFT, LPCC, LP, LCSW)" data-location="Remote" data-specialty="healthcare">
+          <div class="job-card-footer">
+            <a href="https://apply.workable.com/healthcarerecruiter/j/AC77E8D4D4/" class="btn-apply">Apply Now</a>
+          </div>
+          <div class="job-card-top">
+            <span class="job-tag">Therapist</span>
+            <span class="job-type">Full-Time • Remote</span>
+          </div>
+          <h2>Remote FULLY Licensed Therapist (LMFT, LPCC, LP, LCSW)</h2>
+          <p class="job-location">Remote • $72,000 – $86,000 / yr</p>
+          <p class="job-summary">
+            Join a nationwide telehealth practice offering flexible, remote outpatient mental health care.
+          </p>
+        </article>
+
+        <article class="job-card" data-title="Telehealth Mental Health Clinician (LMFT, LPC, LP, LICSW)" data-location="Remote" data-specialty="healthcare">
+          <div class="job-card-footer">
+            <a href="https://apply.workable.com/healthcarerecruiter/j/AA36074FFD/" class="btn-apply">Apply Now</a>
+          </div>
+          <div class="job-card-top">
+            <span class="job-tag">Clinician</span>
+            <span class="job-type">Remote / Full-Time</span>
+          </div>
+          <h2>Telehealth Mental Health Clinician (LMFT, LPC, LP, LICSW)</h2>
+          <p class="job-location">Remote • $65,000 – $78,000 / yr</p>
+          <p class="job-summary">
+            Join a nationwide telehealth practice offering flexible, remote outpatient mental health care.
+          </p>
+        </article>
+
+      </section>
+
+      <div id="emptyState" class="empty-state" hidden>
+        <h2>No matching roles found</h2>
+        <p>Try adjusting your keywords, location, or specialty filters.</p>
+      </div>
+
+    </div>
+  </main>
     <!-- Main Content Area -->
     <main class="main-content">
       <div class="button-container">
