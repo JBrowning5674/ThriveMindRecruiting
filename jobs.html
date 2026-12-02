@@ -48,142 +48,240 @@
       </div>
     </nav>
 
-  <!-- Main Job Board Content -->
-  <main class="jobs-main">
-    <div class="container">
+    <!-- Main Job Board Content -->
+    <main class="jobs-main">
+      <div class="container">
 
-      <!-- Search Hero Bar -->
-      <section class="search-banner" aria-labelledby="jobBoardHeading">
-        <div class="search-intro">
-          <h1 id="jobBoardHeading">Find Your Next Opportunity</h1>
-          <p>Explore open roles curated by ThriveMind Recruiting across Las Vegas and remote teams.</p>
+        <!-- Search Hero Bar -->
+        <section class="search-banner" aria-labelledby="jobBoardHeading">
+          <div class="search-intro">
+            <h1 id="jobBoardHeading">Find Your Next Opportunity</h1>
+            <p>Explore open roles curated by ThriveMind Recruiting across Las Vegas and remote teams.</p>
+          </div>
+
+          <form id="jobSearchForm" class="search-bar" action="#" method="GET">
+            <div class="search-field">
+              <label for="keywordInput" class="sr-only">Job Title or Keywords</label>
+              <input 
+                type="text" 
+                id="keywordInput" 
+                name="q" 
+                placeholder="Job title, skill, or keyword...">
+            </div>
+
+            <div class="search-field">
+              <label for="locationSelect" class="sr-only">Location</label>
+              <select id="locationSelect" name="location">
+                <option value="all">All Locations</option>
+                <option value="Remote">Remote</option>
+              </select>
+            </div>
+
+            <div class="search-field">
+              <label for="specialtySelect" class="sr-only">Specialty</label>
+              <select id="specialtySelect" name="specialty">
+                <option value="all">All Specialties</option>
+              </select>
+            </div>
+
+            <button type="submit" id="searchJobsBtn" class="btn-search">Search Jobs Now</button>
+          </form>
+        </section>
+
+        <!-- Results Count & Reset -->
+        <div class="results-toolbar">
+          <p id="resultsCount" class="results-count">Loading open positions from Workable...</p>
+          <button type="button" id="resetFiltersBtn" class="btn-reset">Reset Filters</button>
         </div>
 
-        <form id="jobSearchForm" class="search-bar" action="#" method="GET">
-          <div class="search-field">
-            <label for="keywordInput" class="sr-only">Job Title or Keywords</label>
-            <input 
-              type="text" 
-              id="keywordInput" 
-              name="q" 
-              placeholder="Job title, skill, or keyword..."
-            >
-          </div>
+        <!-- Live Workable Job Listings Grid (Populated Automatically) -->
+        <section class="jobs-grid" id="jobsGrid" aria-label="Open Job Listings">
+          <!-- Workable jobs render here automatically -->
+        </section>
 
-          <div class="search-field">
-            <label for="locationSelect" class="sr-only">Location</label>
-            <select id="locationSelect" name="location">
-              <option value="all">All Locations</option>
-              <option value="Remote">Remote</option>
-            </select>
-          </div>
+        <div id="emptyState" class="empty-state" hidden>
+          <h2>No matching roles found</h2>
+          <p>Try adjusting your keywords, location, or specialty filters.</p>
+        </div>
 
-          <div class="search-field">
-            <label for="specialtySelect" class="sr-only">Specialty</label>
-            <select id="specialtySelect" name="specialty">
-              <option value="all">All Specialties</option>
-              <option value="Healthcare">Healthcare</option>
-            </select>
-          </div>
-
-          <button type="submit" id="searchJobsBtn" class="btn-search">Search Jobs Now</button>
-        </form>
-      </section>
-
-      <!-- Results Count & Reset -->
-      <div class="results-toolbar">
-        <p id="resultsCount" class="results-count">Showing 4 open positions</p>
-        <button type="button" id="resetFiltersBtn" class="btn-reset">Reset Filters</button>
-      </div>
-
-      <!-- Job Listings Grid -->
-      <section class="jobs-grid" id="jobsGrid" aria-label="Open Job Listings">
-
-        <article class="job-card" data-title="Teletherapist (1099 Independent Contractor)" data-location="Remote" data-specialty="Healthcare">
-          <div class="job-card-footer">
-            <a href="https://apply.workable.com/healthcarerecruiter/j/13ECCE44A0/" class="btn-apply">Apply Now</a>
-          </div>
-          <div class="job-card-top">
-            <span class="job-tag">Remote | Contract</span>
-            <span class="job-type">Full-Time • Hybrid</span>
-          </div>
-          <h2>Teletherapist (1099 Independent Contractor)</h2>
-          <p class="job-location">Remote • $95,000 – $115,000 / yr</p>
-          <p class="job-summary">
-            Autonomous, client-centered Licensed Psychotherapist to deliver outpatient clinical care via telehealth.
-          </p>
-        </article>
-
-        <article class="job-card" data-title="Licensed Psychotherapist (1099 Independent Contractor)" data-location="Remote" data-specialty="healthcare">
-          <div class="job-card-footer">
-            <a href="https://apply.workable.com/healthcarerecruiter/j/86F5B304B8/" class="btn-apply">Apply Now</a>
-          </div>
-          <div class="job-card-top">
-            <span class="job-tag">Psychotherapist</span>
-            <span class="job-type">Full-Time • Remote</span>
-          </div>
-          <h2>Licensed Psychotherapist (1099 Independent Contractor)</h2>
-          <p class="job-location">Remote • $90,000 – $110,000 / yr</p>
-          <p class="job-summary">
-            Autonomous, client-centered Licensed Psychotherapist to deliver outpatient clinical care via telehealth.
-          </p>
-        </article>
-
-        <article class="job-card" data-title="Remote FULLY Licensed Therapist (LMFT, LPCC, LP, LCSW)" data-location="Remote" data-specialty="healthcare">
-          <div class="job-card-footer">
-            <a href="https://apply.workable.com/healthcarerecruiter/j/AC77E8D4D4/" class="btn-apply">Apply Now</a>
-          </div>
-          <div class="job-card-top">
-            <span class="job-tag">Therapist</span>
-            <span class="job-type">Full-Time • Remote</span>
-          </div>
-          <h2>Remote FULLY Licensed Therapist (LMFT, LPCC, LP, LCSW)</h2>
-          <p class="job-location">Remote • $72,000 – $86,000 / yr</p>
-          <p class="job-summary">
-            Join a nationwide telehealth practice offering flexible, remote outpatient mental health care.
-          </p>
-        </article>
-
-        <article class="job-card" data-title="Telehealth Mental Health Clinician (LMFT, LPC, LP, LICSW)" data-location="Remote" data-specialty="healthcare">
-          <div class="job-card-footer">
-            <a href="https://apply.workable.com/healthcarerecruiter/j/AA36074FFD/" class="btn-apply">Apply Now</a>
-          </div>
-          <div class="job-card-top">
-            <span class="job-tag">Clinician</span>
-            <span class="job-type">Remote / Full-Time</span>
-          </div>
-          <h2>Telehealth Mental Health Clinician (LMFT, LPC, LP, LICSW)</h2>
-          <p class="job-location">Remote • $65,000 – $78,000 / yr</p>
-          <p class="job-summary">
-            Join a nationwide telehealth practice offering flexible, remote outpatient mental health care.
-          </p>
-        </article>
-
-      </section>
-
-      <div id="emptyState" class="empty-state" hidden>
-        <h2>No matching roles found</h2>
-        <p>Try adjusting your keywords, location, or specialty filters.</p>
-      </div>
-
-    </div>
-  </main>
-    <!-- Main Content Area -->
-    <main class="main-content">
-      <div class="button-container">
-        <a href="https://apply.workable.com/healthcarerecruiter/" class="pill-button" target="_blank" rel="noopener noreferrer">Search Jobs Now</a>
       </div>
     </main>
 
     <!-- Footer -->
     <footer class="copyright">
       <div class="container">
-        <p>&copy; ThriveMind Recruiting. Copyright 2026. All Rights Reserved.</p>
+        <p>© ThriveMind Recruiting. Copyright 2026. All Rights Reserved.</p>
       </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
     <script src="script.js"></script>
+
+    <!-- Fetch & Filter Live Jobs from Workable -->
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const ACCOUNT_SLUG = "healthcarerecruiter";
+        const WORKABLE_API_V1 = `https://apply.workable.com/api/v1/widget/accounts/${ACCOUNT_SLUG}`;
+
+        const jobsGrid = document.getElementById("jobsGrid");
+        const resultsCount = document.getElementById("resultsCount");
+        const emptyState = document.getElementById("emptyState");
+        const searchForm = document.getElementById("jobSearchForm");
+        const keywordInput = document.getElementById("keywordInput");
+        const locationSelect = document.getElementById("locationSelect");
+        const specialtySelect = document.getElementById("specialtySelect");
+        const resetFiltersBtn = document.getElementById("resetFiltersBtn");
+
+        let allWorkableJobs = [];
+
+        // Format location text cleanly from Workable's job object
+        function formatLocation(job) {
+          if (job.telecommuting) return "Remote";
+          const parts = [job.city, job.state, job.country].filter(Boolean);
+          return parts.length ? parts.join(", ") : "Remote / Flexible";
+        }
+
+        // Populate Location & Specialty dropdowns dynamically from live Workable jobs
+        function populateDropdowns(jobs) {
+          const locations = new Set(["Remote"]);
+          const departments = new Set();
+
+          jobs.forEach(job => {
+            const loc = formatLocation(job);
+            if (loc) locations.add(loc);
+            if (job.department) departments.add(job.department);
+          });
+
+          locationSelect.innerHTML = '<option value="all">All Locations</option>';
+          locations.forEach(loc => {
+            const opt = document.createElement("option");
+            opt.value = loc;
+            opt.textContent = loc;
+            locationSelect.appendChild(opt);
+          });
+
+          specialtySelect.innerHTML = '<option value="all">All Specialties</option>';
+          departments.forEach(dept => {
+            const opt = document.createElement("option");
+            opt.value = dept;
+            opt.textContent = dept;
+            specialtySelect.appendChild(opt);
+          });
+        }
+
+        // Render matching jobs using your existing .job-card structure
+        function renderJobs(jobs) {
+          jobsGrid.innerHTML = "";
+
+          if (!jobs.length) {
+            resultsCount.textContent = "Showing 0 open positions";
+            emptyState.hidden = false;
+            return;
+          }
+
+          emptyState.hidden = true;
+          resultsCount.textContent = `Showing ${jobs.length} open position${jobs.length === 1 ? "" : "s"}`;
+
+          jobs.forEach(job => {
+            const title = job.title || "Open Position";
+            const locationText = formatLocation(job);
+            const department = job.department || "Healthcare";
+            const employmentType = job.employment_type || "Full-Time";
+            const applyUrl = job.url || `https://apply.workable.com/${ACCOUNT_SLUG}/j/${job.shortcode}/`;
+            const postedDate = job.published_on ? `Posted ${job.published_on}` : "Active Opening";
+
+            const card = document.createElement("article");
+            card.className = "job-card";
+            card.innerHTML = `
+              <div class="job-card-footer">
+                <a href="${applyUrl}" target="_blank" rel="noopener noreferrer" class="btn-apply">Apply Now</a>
+              </div>
+              <div class="job-card-top">
+                <span class="job-tag">${department}</span>
+                <span class="job-type">${employmentType} • ${locationText}</span>
+              </div>
+              <h2>${title}</h2>
+              <p class="job-location">${locationText} • ${postedDate}</p>
+              <p class="job-summary">
+                Click Apply Now to view full qualifications, compensation details, and submit your application through ThriveMind Recruiting's Workable portal.
+              </p>
+            `;
+            jobsGrid.appendChild(card);
+          });
+        }
+
+        // Filter the loaded Workable jobs when Search Jobs Now is clicked
+        function filterJobs() {
+          const keyword = keywordInput.value.trim().toLowerCase();
+          const selectedLocation = locationSelect.value.toLowerCase();
+          const selectedSpecialty = specialtySelect.value.toLowerCase();
+
+          const filtered = allWorkableJobs.filter(job => {
+            const title = (job.title || "").toLowerCase();
+            const dept = (job.department || "").toLowerCase();
+            const loc = formatLocation(job).toLowerCase();
+
+            const matchesKeyword = !keyword || title.includes(keyword) || dept.includes(keyword) || loc.includes(keyword);
+            const matchesLocation = selectedLocation === "all" || loc.includes(selectedLocation);
+            const matchesSpecialty = selectedSpecialty === "all" || dept === selectedSpecialty;
+
+            return matchesKeyword && matchesLocation && matchesSpecialty;
+          });
+
+          renderJobs(filtered);
+        }
+
+        // Fetch live jobs from Workable's public widget feed (with CORS fallback)
+        async function loadWorkableJobs() {
+          const endpoints = [
+            WORKABLE_API_V1,
+            `https://api.allorigins.win/raw?url=${encodeURIComponent(WORKABLE_API_V1)}`
+          ];
+
+          for (const url of endpoints) {
+            try {
+              const response = await fetch(url);
+              if (!response.ok) continue;
+              const data = await response.json();
+              if (data && Array.isArray(data.jobs)) {
+                allWorkableJobs = data.jobs;
+                populateDropdowns(allWorkableJobs);
+                renderJobs(allWorkableJobs);
+                return;
+              }
+            } catch (err) {
+              // Try next endpoint if CORS blocks direct fetch
+            }
+          }
+
+          // Fallback link if Workable's feed cannot be reached from the browser
+          resultsCount.textContent = "Unable to load live feed automatically.";
+          jobsGrid.innerHTML = `
+            <article class="job-card">
+              <div class="job-card-footer">
+                <a href="https://apply.workable.com/${ACCOUNT_SLUG}/" target="_blank" rel="noopener noreferrer" class="btn-apply">View All Open Roles</a>
+              </div>
+              <h2>Browse All ThriveMind Recruiting Positions</h2>
+              <p class="job-summary">View and apply directly to all current openings on our official Workable career portal.</p>
+            </article>
+          `;
+        }
+
+        searchForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          filterJobs();
+        });
+
+        resetFiltersBtn.addEventListener("click", () => {
+          keywordInput.value = "";
+          locationSelect.value = "all";
+          specialtySelect.value = "all";
+          renderJobs(allWorkableJobs);
+        });
+
+        loadWorkableJobs();
+      });
+    </script>
   </body>
 </html>
