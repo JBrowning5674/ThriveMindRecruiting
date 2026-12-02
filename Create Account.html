@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>Create Account | ThriveMind Recruiting</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="Images/Brain.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="Images/Brain.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+
+  <body>
+    <!-- Top Utility Bar -->
+    <header class="site-header border-bottom bg-light">
+      <div class="container py-1 d-flex justify-content-end">
+        <div class="account-links small">
+          <a href="My Account.html">My Account</a>
+          <span class="divider mx-1">|</span>
+          <a href="Login.html">Login</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center font-weight-bold text-primary" href="index.html">
+          <img src="Images/Brain.png" alt="ThriveMind Brain Logo" class="brand-logo mr-2">
+          <span>ThriveMind<span class="text-dark"> Recruiting</span></span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav align-items-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="foremployers.html">For Employers</a></li>
+            <li class="nav-item"><a class="nav-link" href="jobs.html">Job Board</a></li>
+            <li class="nav-item ml-lg-3"><a class="btn btn-primary px-4 rounded-pill" href="contactus.html">Get in Touch</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Create Account Main Content -->
+    <main class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7 col-md-9">
+            <div class="bg-white rounded shadow-sm p-4 p-md-5">
+              <div class="text-center mb-4">
+                <h1 class="h2 font-weight-bold mb-2">Create Your Account</h1>
+                <p class="text-muted mb-0">Join ThriveMind Recruiting to save roles, track applications, and manage your profile.</p>
+              </div>
+
+              <form id="createAccountForm" action="#" method="POST">
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label for="regFirstName">First Name</label>
+                    <input type="text" class="form-control" id="regFirstName" name="firstName" required>
+                  </div>
+                  <div class="form-group col-md-6">
+                    <label for="regLastName">Last Name</label>
+                    <input type="text" class="form-control" id="regLastName" name="lastName" required>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="regEmail">Email Address</label>
+                  <input type="email" class="form-control" id="regEmail" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label for="regSpecialty">Primary Specialty</label>
+                    <select class="form-control" id="regSpecialty" name="specialty">
+                      <option value="healthcare">Healthcare & Clinical</option>
+                      <option value="finance">Finance & Accounting</option>
+                      <option value="operations">Operations & Management</option>
+                    </select>
+                  </div>
+                  <div class="form-group col-md-6">
+                    <label for="regRole">Account Type</label>
+                    <select class="form-control" id="regRole" name="role">
+                      <option value="job-seeker">Job Seeker</option>
+                      <option value="employer">Employer / Hiring Partner</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label for="regPassword">Password</label>
+                    <input type="password" class="form-control" id="regPassword" name="password" minlength="8" placeholder="Minimum 8 characters" required>
+                  </div>
+                  <div class="form-group col-md-6">
+                    <label for="regConfirmPassword">Confirm Password</label>
+                    <input type="password" class="form-control" id="regConfirmPassword" name="confirmPassword" minlength="8" placeholder="Re-enter password" required>
+                  </div>
+                </div>
+
+                <div class="form-group form-check mt-2">
+                  <input type="checkbox" class="form-check-input" id="regAlerts" name="jobAlerts" checked>
+                  <label class="form-check-label small text-muted" for="regAlerts">
+                    Send me email alerts when new roles match my specialty.
+                  </label>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block py-2 font-weight-semibold mt-3">
+                  Create Account
+                </button>
+
+                <div id="accountCreatedMessage" class="alert alert-success mt-3 d-none" role="alert">
+                  Account created! Redirecting you to <a href="My Account.html" class="alert-link">My Account</a>...
+                </div>
+
+                <p class="text-center small text-muted mt-4 mb-0">
+                  Already have an account? <a href="Login.html">Log in here</a>
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="copyright">
+      <div class="container">
+        <p>© ThriveMind Recruiting. Copyright 2026. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('createAccountForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const password = document.getElementById('regPassword').value;
+        const confirmPassword = document.getElementById('regConfirmPassword').value;
+        const msgBox = document.getElementById('accountCreatedMessage');
+
+        if (password !== confirmPassword) {
+          msgBox.className = 'alert alert-danger mt-3';
+          msgBox.textContent = 'Passwords do not match. Please re-enter them.';
+          return;
+        }
+
+        msgBox.className = 'alert alert-success mt-3';
+        msgBox.innerHTML = 'Account created! <a href="My Account.html" class="alert-link">Go to My Account</a>.';
+      });
+    </script>
+  </body>
+</html>

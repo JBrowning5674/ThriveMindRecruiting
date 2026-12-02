@@ -1,6 +1,4 @@
-/* =========================================
-   1. Global Reset & Base Layout
-   ========================================= */
+/* --- Global Reset & Base Layout --- */
 *,
 *::before,
 *::after {
@@ -25,9 +23,7 @@ body {
     min-height: 100vh;
 }
 
-/* =========================================
-   2. Header, Utility Bar & Navigation
-   ========================================= */
+/* --- Header, Utility Bar & Navigation ---*/
 .site-header {
     width: 100%;
     background-color: #ffffff;
@@ -753,7 +749,7 @@ html, body {
   height: 100%;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   color: var(--brand-dark);
-  background-color: var(--bg-sage);
+  background-color: #eaf4f4;
   display: flex;
   flex-direction: column;
 }
