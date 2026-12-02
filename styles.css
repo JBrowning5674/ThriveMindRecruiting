@@ -16,11 +16,14 @@ body {
 }
 
 body {
-    font-family: 'Inter', Arial, Helvetica, sans-serif;
-    color: #1f2937;
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #d9dec5;
+  color: #1f241f;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 /* --- Header, Utility Bar & Navigation ---*/
@@ -1048,4 +1051,136 @@ html, body {
   background-color: var(--bg-white);
   border-color: var(--brand-blue);
   box-shadow: 0 0 0 3px rgba(0, 119, 255, 0.15);
+}
+/* Base & Continuous Sage Background */
+html {
+  background-color: #d9dec5;
+}
+
+
+
+/* Header & Navigation */
+.site-header {
+  background-color: #d9dec5;
+  border-bottom: 1px solid rgba(31, 36, 31, 0.12);
+}
+
+.brand-logo {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-name {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #1f241f;
+  letter-spacing: -0.02em;
+}
+
+.account-links a {
+  color: #1f241f;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.account-links a:hover {
+  opacity: 0.7;
+  text-decoration: underline;
+}
+
+.main-nav-list .nav-link {
+  color: #1f241f !important;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 0.5rem 1.1rem;
+  transition: color 0.2s ease;
+}
+
+.main-nav-list .nav-item.active .nav-link,
+.main-nav-list .nav-link:hover {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* Main Content & Typography */
+.about-main {
+  flex: 1;
+  background-color: #eaf4f4;
+}
+
+.page-heading {
+  font-size: 2.35rem;
+  font-weight: 700;
+  color: #1f241f;
+  background-color: transparent;
+}
+
+.heading-underline {
+  width: 70px;
+  height: 4px;
+  background-color: #2f3e2e;
+  border-radius: 2px;
+  margin-top: 0.75rem;
+}
+
+/* Content Cards */
+.about-card {
+  background-color: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(47, 62, 46, 0.18);
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2f3e2e;
+  margin-bottom: 0.85rem;
+}
+
+.section-text {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #2b302b;
+}
+
+/* Uniform CTA Buttons */
+.btn-thrive {
+  background-color: #2f3e2e;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.75rem 1.5rem;
+  min-width: 210px;
+  border-radius: 6px;
+  border: 2px solid #2f3e2e;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-thrive:hover {
+  background-color: #1d271c;
+  border-color: #1d271c;
+  color: #ffffff;
+}
+
+/* Black Footer */
+.site-footer {
+  background-color: #111111;
+  color: #ffffff;
+  font-size: 0.9rem;
+}
+
+.footer-subtext {
+  color: #b5bdb5;
+  font-size: 0.82rem;
 }
