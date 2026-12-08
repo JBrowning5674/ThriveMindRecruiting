@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VisualLightBox>
+    <Gallery version="2.5">
+        <Settings>
+            <AppName>WOW Slider</AppName>
+            <AppUrlS>WOWSlider.com</AppUrlS>
+            <AppVersion>9.0</AppVersion>
+            <AutoPlay>true</AutoPlay>
+            <AutoPlayVideo>false</AutoPlayVideo>
+            <Captions>true</Captions>
+            <CaptionsEffect>parallax</CaptionsEffect>
+            <Controls>true</Controls>
+            <FontSize>14</FontSize>
+            <FullScreen>false</FullScreen>
+            <GalleryName>a</GalleryName>
+            <GallerySuffix>0</GallerySuffix>
+            <HtmlCharset>UTF-8</HtmlCharset>
+            <ImageAspectRatio>true</ImageAspectRatio>
+            <ImageEffect>dribbles</ImageEffect>
+            <ImageFillColor>#000000</ImageFillColor>
+            <ImageHeight>720</ImageHeight>
+            <ImageQuality>90</ImageQuality>
+            <ImageShrink2>false</ImageShrink2>
+            <ImageStretch>true</ImageStretch>
+            <ImageTemplate>C:/Program Files (x86)/WOW Slider/templates/backgnd/mellow/</ImageTemplate>
+            <ImageTemplateName>Mellow</ImageTemplateName>
+            <ImageWidth>1280</ImageWidth>
+            <Images>true</Images>
+            <JoomlaType>2.5</JoomlaType>
+            <OneLoop>false</OneLoop>
+            <OrderRandom>true</OrderRandom>
+            <PlayPause>true</PlayPause>
+            <Preloader>false</Preloader>
+            <PublishFileName>C:/Users/Warfi/OneDrive/Documents/index.html</PublishFileName>
+            <PublishIndex>index.html</PublishIndex>
+            <PublishPath>C:/Users/Warfi/OneDrive/Documents</PublishPath>
+            <PublishPreview>true</PublishPreview>
+            <PublishType>file</PublishType>
+            <RelativePath>false</RelativePath>
+            <ShowBullets>0</ShowBullets>
+            <ShowControls>false</ShowControls>
+            <ShowTooltips>1</ShowTooltips>
+            <SizeStyle>2</SizeStyle>
+            <SlideshowDelay>20</SlideshowDelay>
+            <SlideshowDuration>20</SlideshowDuration>
+            <SoundEnable>0</SoundEnable>
+            <SoundFileName></SoundFileName>
+            <StopOnHover>false</StopOnHover>
+            <SwipeSupport>2</SwipeSupport>
+            <TemplateColor>#000000</TemplateColor>
+            <TemplateFont>Tahoma</TemplateFont>
+            <TemplateName>mellow</TemplateName>
+            <ThumbAlign>bottom</ThumbAlign>
+            <ThumbFormat>jpg</ThumbFormat>
+            <ThumbHeight>48</ThumbHeight>
+            <ThumbQuality>90</ThumbQuality>
+            <ThumbWidth>0</ThumbWidth>
+            <Thumbnails>true</Thumbnails>
+            <TooltipPos>bottom</TooltipPos>
+            <noFrame>0</noFrame>
+        </Settings>
+        <Images RelativePath="false">
+            <Image>
+                <url>D:/GRC/GRC 275 - Web Design II/Thrive Mind Recruiting CSS/Images/0815sch-waterfall-4530195.jpg</url>
+                <title>0815sch-waterfall-4530195</title>
+                <filesize>3686412</filesize>
+            </Image>
+            <Image>
+                <url>D:/GRC/GRC 275 - Web Design II/Thrive Mind Recruiting CSS/Images/bessi-tree-838667_1920.jpg</url>
+                <title>bessi-tree-838667_1920</title>
+                <filesize>256651</filesize>
+            </Image>
+            <Image>
+                <url>D:/GRC/GRC 275 - Web Design II/Thrive Mind Recruiting CSS/Images/beasternchen-lavender-10368717.jpg</url>
+                <title>beasternchen-lavender-10368717</title>
+                <filesize>2400230</filesize>
+            </Image>
+            <Image>
+                <url>D:/GRC/GRC 275 - Web Design II/Thrive Mind Recruiting CSS/Images/Sand.jpg</url>
+                <title>Sand</title>
+                <filesize>130550</filesize>
+            </Image>
+            <Image>
+                <url>D:/GRC/GRC 275 - Web Design II/Thrive Mind Recruiting CSS/Images/Beach.jpg</url>
+                <title>Beach</title>
+                <filesize>589341</filesize>
+            </Image>
+        </Images>
+    </Gallery>
+</VisualLightBox>

@@ -206,13 +206,6 @@ body {
   letter-spacing: -0.02em;
 }
 
-.heading-underline {
-  width: 68px;
-  height: 3px;
-  background-color: var(--dark-navy);
-  border-radius: 2px;
-}
-
 .about-card,
 .info-card,
 .benefit-card,
